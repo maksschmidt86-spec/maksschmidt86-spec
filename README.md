@@ -32,7 +32,7 @@ Currently diving deep into:
 
 ## 🌟 Featured Projects
 
-###  [pilzfinder](https://github.com/maksschmidt86-spec/pilzfinder) *(Private)*
+###  [FungiPaw](https://github.com/maksschmidt86-spec/pilzfinder) *(Private)*
 **AI-powered mushroom identification tool** built with OpenCV. My first self-developed computer vision project — taught me how to blend image processing with practical real-world use cases.
 > 🏷️ `OpenCV` `Python` `Computer Vision` `MIT License`
 
