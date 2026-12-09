@@ -18,6 +18,22 @@ den Ablauf tatsächlich verbessert.
 
 ## Prozessprojekte
 
+### 🤖 Kundenservice-Bot mit Belegpflicht
+Ein Bot, der Kundenfragen ausschließlich aus hinterlegtem Wissen beantwortet.
+Vier Sperren verhindern erfundene Antworten: Quelle zitieren, jede Zahl gegen die
+zitierte Stelle prüfen, Rechtsthemen immer an einen Menschen, nach dem zweiten
+Fehlversuch Übergabe. Der Kern ist nicht der Chat, sondern der Nachweis, dass die
+Antwort gedeckt ist.
+
+**Status:** Suche, Belegprüfung und Übergabe mit **57 automatisierten Tests**
+abgesichert, CI grün, n8n-Gerüst importiert. Die Antwortqualität eines echten
+Sprachmodells ist **nicht gemessen** (kein API-Schlüssel im Test), die
+Wissensbasis ist fiktiv.
+
+`Python` · `RAG` · `pytest` · `Flask` · `n8n` · `GitHub Actions`
+
+[Zum Repository](https://github.com/maksschmidt86-spec/kundenservice-rag) · [Prozessaufnahme](https://github.com/maksschmidt86-spec/kundenservice-rag/blob/main/docs/PROZESS.md)
+
 ### 🧾 Rechnungseingang mit Freigabe-Gate
 Rechnungen werden per KI ausgelesen, eine Regel-Engine entscheidet über den
 Freigabeweg (automatisch, Vier-Augen, Geschäftsführung, Prüfung, Ablehnung) und
