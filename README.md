@@ -1,110 +1,48 @@
-#  Hey, I'm Maksymilian!
+# Maksymilian Schmidt
 
-> Python developer in the making — turning coffee into code, one commit at a time. ☕→💻
+**KI-Prozessautomatisierung** — Prozessaufnahme, n8n-Workflows, Python.
+Ich automatisiere wiederkehrende Büroprozesse und prüfe, ob die Automatisierung
+den Ablauf tatsächlich verbessert.
 
----
-
-## 🚀 About Me
-
-I'm a passionate self-taught Python developer who loves building practical tools and exploring new technologies. What started as curiosity about `for` loops has evolved into building **computer vision apps**, **LLM-powered agents**, and **team hackathon projects**.
-
-Currently diving deep into:
-- 🤖 **AI & LLM Integration** (OpenAI API, multi-agent systems)
-- 🖼️ **Computer Vision** (OpenCV)
-- 🎮 **Game Development** (terminal-based games with Rich UI)
-- 🌐 **APIs & Web Scraping** (Wikipedia API, REST APIs)
-- 🤝 **Collaborative Development** (Git, GitHub, team workflows)
+📍 Hamburg / Kiel
 
 ---
 
-## 🛠️ Tech Stack
+## Wie ich arbeite
 
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | Python 🐍 |
-| **AI/ML** | OpenAI API, LLM Agents, Prompt Engineering |
-| **Computer Vision** | OpenCV |
-| **UI/UX** | Rich (Terminal UIs) |
-| **Tools** | Git, GitHub, PyCharm, uv |
-| **APIs** | Wikipedia API, REST APIs |
+1. **Prozessaufnahme** — Ablauf, Beteiligte, Durchlaufzeit und Fehlerquellen erfassen
+2. **Priorisierung** — was kostet am meisten Zeit, was passiert am häufigsten
+3. **Prototyp** — kleine, umkehrbare Automatisierung statt Großprojekt
+4. **Messung** — Trefferquote und Zeit pro Vorgang, vorher gegen nachher
+5. **Rollout** — Mensch prüft, bevor die KI etwas versendet
 
----
+## Aktuelles Projekt
 
-## 🌟 Featured Projects
+### 📧 E-Mail- und Posteingangs-Triage
+Prototyp für zentrale Postfächer: Eine KI klassifiziert eingehende Mails nach
+Thema und Dringlichkeit, leitet sie an die zuständige Abteilung weiter und erstellt
+einen Antwortentwurf auf Deutsch. Abteilungen und Schlüsselwörter liegen in einer
+YAML-Konfiguration, damit Fachbereiche sie ohne Code ändern können.
 
-###  [FungiPaw](https://github.com/maksschmidt86-spec/pilzfinder) *(Private)*
-**AI-powered mushroom identification tool** built with OpenCV. My first self-developed computer vision project — taught me how to blend image processing with practical real-world use cases.
-> 🏷️ `OpenCV` `Python` `Computer Vision` `MIT License`
+**Status:** Konzept und n8n-Workflow dokumentiert, **noch nicht mit echten
+Postfächern betrieben**. Kennzahlen im Repository sind Zielwerte, keine Messungen.
 
-### 🤖 [TradingAgents](https://github.com/maksschmidt86-spec/TradingAgents) *(Public)*
-**Multi-Agent LLM Financial Trading Framework** — an ambitious project exploring how multiple AI agents can collaborate to analyze and execute trading strategies.
-> 🏷️ `LLM` `Multi-Agent` `Finance` `Apache 2.0`
+`n8n` · `OpenAI API` · `IMAP` · `Slack` · `YAML-Konfiguration` · `GitHub Actions`
 
-###  WikiTrivia *(Hackathon Project)*
-**Wikipedia-powered trivia game** with AI-generated true/false questions. Built as a team project featuring:
-- Beautiful terminal UI with Rich
-- Wikipedia API integration with caching
-- OpenAI (GPT-5-nano) for dynamic question generation
-- Modular architecture with clean separation of concerns
-> 🏷️ `Team Project` `OpenAI` `Wikipedia API` `Rich` `Hackathon`
+[Zum Repository](https://github.com/maksschmidt86-spec/Intelligente-E-Mail--und-Posteingangs-Triage) · [Fallstudie](https://github.com/maksschmidt86-spec/Intelligente-E-Mail--und-Posteingangs-Triage/blob/main/docs/CASE_STUDY.md)
 
-### ❄️ [Snowman-Meltdown](https://github.com/maksschmidt86-spec/Snowman-Meltdown) *(Public)*
-A fun Python game project — learning game logic and user interaction.
+## Weitere Projekte
 
-### ✅ [todo-app](https://github.com/maksschmidt86-spec/todo-app) *(Public)*
-Classic productivity app to master data structures and file handling.
+| Projekt | Worum es geht | Technik |
+|---|---|---|
+| [Python in 30 Tagen](https://github.com/maksschmidt86-spec/python-fuer-anfaenger-in-30-tagen) | Selbstlernkurs mit 30 lauffähigen Programmen, Tests und Spickzettel | Python, pytest, MIT-Lizenz |
+| [Todo-App](https://github.com/maksschmidt86-spec/todo-app) | Webanwendung mit Datenbank, Templates und Logging | Flask, SQLAlchemy |
+| [MoviWebApp](https://github.com/maksschmidt86-spec/MoviWebApp) | Filmverwaltung mit externer API | Flask, OMDb-API |
 
----
+## Werkzeuge
 
-## 📈 What I'm Learning Right Now
+`Python` · `n8n` · `OpenAI API` · `Flask` · `SQLAlchemy` · `pytest` · `Git` · `Docker` · `YAML`
 
-- [x] Basic Python syntax & control structures
-- [x] Functions, modules & imports
-- [x] Working with APIs (Wikipedia, OpenAI)
-- [x] Git & GitHub collaboration workflows
-- [ ] Object-Oriented Programming (OOP)
-- [ ] Testing & debugging best practices
-- [ ] Building web applications
+## Kontakt
 
----
-
-## 🎯 Goals
-
-- 🏗️ Build more **real-world applications** that solve actual problems
--  Deepen my understanding of **software architecture** and clean code
-- 🤝 Contribute to **open-source projects** and grow as a team player
-- 🎓 Eventually transition into a **professional developer role**
-
----
-
-## 💬 Let's Connect!
-
-I'm always excited to:
-- 🤝 Collaborate on **beginner-friendly Python projects**
-- 🧠 Exchange ideas about **clean code and best practices**
-- 📖 Learn from more experienced developers
-- 🎉 Celebrate small wins together!
-
-**Ask me about:** My latest learning progress, mushroom hunting, or good Python resources for beginners!
-
----
-
-## 📬 Contact
-
-- 📧 **Email:** [maks.schmidt86@gmail.com](mailto:maks.schmidt86@gmail.com)
-- 🐙 **GitHub:** [@maksschmidt86-spec](https://github.com/maksschmidt86-spec)
-- 🗣️ **Pronouns:** he/him
-
----
-
-## 🎲 Fun Facts
-
-- ⚡ My first `for` loop actually worked — even though I only understood half the code at the time! 🚀
-- 🍄 I built a mushroom finder before I fully understood classes. Priorities!
-- ☕ I believe the best code is written with a good cup of coffee nearby.
-
----
-
-<p align="center">
-  <em>Thanks for visiting my profile! Don't forget to ⭐ my repos if you find them interesting.</em>
-</p>
+E-Mail: [maks.schmidt86@gmail.com](mailto:maks.schmidt86@gmail.com)
