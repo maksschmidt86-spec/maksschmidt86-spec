@@ -16,7 +16,21 @@ den Ablauf tatsächlich verbessert.
 4. **Messung** — Trefferquote und Zeit pro Vorgang, vorher gegen nachher
 5. **Rollout** — Mensch prüft, bevor die KI etwas versendet
 
-## Aktuelles Projekt
+## Prozessprojekte
+
+### 🧾 Rechnungseingang mit Freigabe-Gate
+Rechnungen werden per KI ausgelesen, eine Regel-Engine entscheidet über den
+Freigabeweg (automatisch, Vier-Augen, Geschäftsführung, Prüfung, Ablehnung) und
+liefert Begründung plus nächsten Schritt. Die Regeln liegen in einer
+YAML-Konfiguration, nicht im Workflow.
+
+**Status:** Regel-Engine und HTTP-Dienst mit **31 automatisierten Tests**
+abgesichert, CI grün. Das n8n-Workflow-Gerüst ist nicht in Betrieb, Kennzahlen
+sind definiert, aber nicht gemessen.
+
+`Python` · `pytest` · `Flask` · `n8n` · `YAML-Konfiguration` · `GitHub Actions`
+
+[Zum Repository](https://github.com/maksschmidt86-spec/ki-rechnungseingang) · [Prozessaufnahme](https://github.com/maksschmidt86-spec/ki-rechnungseingang/blob/main/docs/PROZESS.md)
 
 ### 📧 E-Mail- und Posteingangs-Triage
 Prototyp für zentrale Postfächer: Eine KI klassifiziert eingehende Mails nach
