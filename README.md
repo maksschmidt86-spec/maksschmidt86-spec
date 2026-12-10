@@ -61,6 +61,22 @@ Postfächern betrieben**. Kennzahlen im Repository sind Zielwerte, keine Messung
 
 [Zum Repository](https://github.com/maksschmidt86-spec/Intelligente-E-Mail--und-Posteingangs-Triage) · [Fallstudie](https://github.com/maksschmidt86-spec/Intelligente-E-Mail--und-Posteingangs-Triage/blob/main/docs/CASE_STUDY.md)
 
+### 🗒️ Meeting-Assistent mit belegten Aufgaben
+Ein Assistent, der Meeting-Transkripte in ein Protokoll mit Entscheidungen und
+Aufgaben verwandelt. Jede Aufgabe trägt Zeitstempel und wörtliches Zitat; unklare
+Zuständigkeit, abgeschwächte oder verneinte Aussagen landen auf einer Prüfliste
+statt bei einer Person. Die Jira-Nutzlasten (Asana und Trello als Adapter) werden
+im Trockenlauf gebaut, nicht ungefragt angelegt.
+
+**Status:** Extraktion, Fristen, Protokoll und Tracker-Nutzlasten mit **79
+automatisierten Tests** abgesichert, CI grün. Die Transkription (Audio → Text)
+ist nicht gebaut, echte Meetings sind nicht gemessen, der n8n-Workflow ist nicht
+ausgeführt.
+
+`Python` · `pytest` · `Flask` · `n8n` · `Jira API` · `YAML-Konfiguration` · `GitHub Actions`
+
+[Zum Repository](https://github.com/maksschmidt86-spec/meeting-assistent) · [Prozessaufnahme](https://github.com/maksschmidt86-spec/meeting-assistent/blob/main/docs/PROZESS.md)
+
 ## Weitere Projekte
 
 | Projekt | Worum es geht | Technik |
@@ -71,7 +87,7 @@ Postfächern betrieben**. Kennzahlen im Repository sind Zielwerte, keine Messung
 
 ## Werkzeuge
 
-`Python` · `n8n` · `OpenAI API` · `Flask` · `SQLAlchemy` · `pytest` · `Git` · `Docker` · `YAML`
+`Python` · `n8n` · `OpenAI API` · `Flask` · `SQLAlchemy` · `pytest` · `Git` · `Docker` · `YAML` · `Jira API`
 
 ## Kontakt
 
