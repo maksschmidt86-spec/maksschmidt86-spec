@@ -77,6 +77,23 @@ ausgeführt.
 
 [Zum Repository](https://github.com/maksschmidt86-spec/meeting-assistent) · [Prozessaufnahme](https://github.com/maksschmidt86-spec/meeting-assistent/blob/main/docs/PROZESS.md)
 
+### 🎯 Lead-Qualifizierung mit CRM-Anreicherung
+Neue Anfragen aus Formular oder Mail werden regelbasiert bewertet (Angebot,
+Budget, Dringlichkeit, Volumen, Entscheider), aus einem lokalen
+Firmenverzeichnis angereichert und als fertige HubSpot- oder
+Pipedrive-Nutzlast gebaut. Bewerbungen und Newsletter werden disqualifiziert,
+Dubletten erkannt, fehlende Daten ausgewiesen statt geraten. Der Vertrieb
+bekommt Score, Gründe und nächsten Schritt — geschrieben wird nichts.
+
+**Status:** Bewertung, Anreicherung, Dublettenprüfung und CRM-Nutzlasten mit
+**88 automatisierten Tests** abgesichert, CI grün. Echte CRM-Aufrufe, echte
+Leads und der n8n-Workflow sind nicht getestet; das Firmenverzeichnis ist
+fiktiv.
+
+`Python` · `pytest` · `Flask` · `n8n` · `HubSpot API` · `YAML-Konfiguration` · `GitHub Actions`
+
+[Zum Repository](https://github.com/maksschmidt86-spec/lead-qualifizierung) · [Prozessaufnahme](https://github.com/maksschmidt86-spec/lead-qualifizierung/blob/main/docs/PROZESS.md)
+
 ## Weitere Projekte
 
 | Projekt | Worum es geht | Technik |
@@ -87,7 +104,7 @@ ausgeführt.
 
 ## Werkzeuge
 
-`Python` · `n8n` · `OpenAI API` · `Flask` · `SQLAlchemy` · `pytest` · `Git` · `Docker` · `YAML` · `Jira API`
+`Python` · `n8n` · `OpenAI API` · `Flask` · `SQLAlchemy` · `pytest` · `Git` · `Docker` · `YAML` · `Jira API` · `HubSpot API`
 
 ## Kontakt
 
